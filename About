@@ -1,0 +1,44 @@
+Technical Architecture
+
+Hardware Components
+
+· ESP32 Microcontroller: Main processing unit with Wi-Fi capability
+· Multi-Sensor Array:
+ · Flame Sensor: Infrared detection for immediate flame recognition
+ · MQ-2 Smoke/Gas Sensor: Air quality monitoring and smoke detection
+ · LM35 Temperature Sensor: Environmental temperature monitoring
+· Actuation System:
+ · DC Diaphragm Pump: 6V water pumping system with pressure capability
+ · Relay Control Circuit: Electrical isolation and high-current handling
+ · TIP31 Transistor: PWM-based motor speed control
+· Indicator System:
+ · Visual Indicators: Red/Green LED status system
+ · Audible Alert: Buzzer for immediate warnings
+
+
+Key Features & Innovations
+
+1. Proportional Response Technology
+
+· 10% Speed: Minor flame detection → Minimal water usage
+· 50% Speed: Confirmed fire → Moderate suppression
+· 100% Speed: Critical fire → Maximum response
+· Adaptive Cycling: 20% off/30% on pattern for optimal water distribution
+
+2. Multi-Sensor Data Fusion
+
+· Sensor Validation: Cross-verification between flame, smoke, and temperature sensors
+· False Positive Filtering: Advanced algorithms prevent false alarms
+· Environmental Adaptation: Automatic calibration for different environments
+
+3. Smart Water Management
+
+· Precision Control: Delivers exact water volume needed for fire size
+· Water Conservation: Prevents wasteful operation through pulsed delivery
+· System Protection: Dry-run protection and overheating prevention
+
+4. Safety Protocols
+
+· Manual Override: Serial commands for system control (OFF/LOW/MEDIUM/HIGH/AUTO)
+· Emergency Mode: Bypass capabilities during critical situations
+· Self-Diagnostics: Continuous system health monitoring
